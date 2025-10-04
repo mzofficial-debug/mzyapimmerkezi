@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projeler - MZ Yapım Merkezi</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #333;
+      line-height: 1.6;
+      padding-top: 60px; /* nav için boşluk */
+      background: #111;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #222;
+      z-index: 1000;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      padding: 15px 25px;
+      display: inline-block;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background: #ffd700;
+      color: #111;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px;
+      color: white;
+    }
+    header h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 20px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .projects-section {
+      padding: 80px 20px;
+      color: #fff;
+    }
+    .projects-section .section-title {
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 50px;
+      font-weight: bold;
+    }
+    .project-item {
+      position: relative;
+      background-size: cover;
+      background-position: center;
+      padding: 60px 40px;
+      margin-bottom: 50px;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .project-item h3 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #ffd700;
+      position: relative;
+      z-index: 2;
+    }
+    .project-item p {
+      font-size: 18px;
+      line-height: 1.8;
+      position: relative;
+      z-index: 2;
+    }
+    .project-item::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.55);
+      z-index: 1;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Anasayfa</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="services.html">Hizmetler</a>
+    <a href="projects.html">Projeler</a>
+    <a href="contact.html">İletişim</a>
+  </nav>
+
+  <header>
+    <h1>MZ Yapım Merkezi</h1>
+    <p>Projelerimiz ve Referanslarımız</p>
+  </header>
+
+  <section class="projects-section" id="projects">
+    <div class="projects-content">
+      <h2 class="section-title">Projelerimiz</h2>
+
+      <div class="project-item" style="background-image: url('dap_ormankoy.jpg');">
+        <h3>DAP YAPI ORMANKÖY (2019-2020)</h3>
+        <p>
+          Bu projede yaklaşık 24 konutun dış cephe giydirmelerini, alüminyum doğramalarını ve skylight sistemlerini tasarlayıp uyguladık. 
+          Cephe içi kapılar, armini sürmeler ve pencereler yaptık. Cephenin estetiği, dayanıklılığı ve sürdürülebilirliği önceliğimizdi. 
+          Fabrika, proje ve uygulama ekiplerimiz mükemmel entegrasyon sağlayarak işin hassasiyetini en iyi şekilde yürüttü. 
+          Bu ilk projemizdi ve başarıyla tamamladığımız için gurur duyduk. Modern alüminyum giydirme cephe sistemlerinin tüm inceliklerini bu projede gösterdik.
+        </p>
+      </div>
+
+      <div class="project-item" style="background-image: url('office360.jpg');">
+        <h3>Office360 Projesi (2020-2021)</h3>
+        <p>
+          Bu projede cephelerin hem açılı hem de yatık olması büyük bir mühendislik zorluğuydu. 
+          Açılır gizli kanat motorlu cephe sistemlerini başarıyla entegre ettik. 
+          Alüminyum kompozit paneller, cam korkuluklar, çeşitli cephe içi kapılar ve katlanır kapılar uyguladık. 
+          Dış cephe görünümünün etkileyici ve çarpıcı olması için özel teknik çözümler geliştirdik. 
+          Yıkanabilir ve temizlenebilir sistemler ile hem estetik hem de fonksiyonellik sağladık. 
+          İşin sonunda ortaya harika bir cephe sistemi çıktı.
+        </p>
+      </div>
+
+      <div class="project-item" style="background-image: url('malta_manfred_villa.jpg');">
+        <h3>Malta Manfred Villa (2021)</h3>
+        <p>
+          Bu özel villada kısım kısım kış bahçeleri, pergola açılır sistemler ve açılıp kapanan korkuluk sistemleri tasarladık. 
+          Cephe içi sürme kapılar ve katlanır kapılar ile özel çözümler geliştirdik. 
+          Bazı alanlarda spider cephe sistemi uygulayarak asansör çevrelerini modern ve şeffaf hale getirdik. 
+          Projenin özgünlüğü ve detaylara gösterdiğimiz özen, MZ Yapım Merkezi’nin tasarım ve uygulama kabiliyetini ortaya koydu.
+        </p>
+      </div>
+
+      <div class="project-item" style="background-image: url('beta_kimya.jpg');">
+        <h3>Beta Kimya Fabrikası ve Ofisi (2019)</h3>
+        <p>
+          Ofis binasının giydirme cepheleri, cephe içi kapılar, fotoselli kapılar ve fabrikanın söveli doğramalarını yaptık. 
+          Stick cephe sistemlerini uyguladık ve çok memnun kaldılar. 
+          Modern ve dayanıklı alüminyum sistemler ile işlevsellik ve estetiği bir araya getirdik. 
+          Projenin her aşamasında profesyonel ekibimizle sorunsuz ilerledik. 
+          Müşteri memnuniyeti en büyük önceliğimiz oldu ve hala projeyi her ziyaretlerinde övgüyle ifade ediyorlar.
+        </p>
+      </div>
+
+      <div class="project-item" style="background-image: url('dakar_amsar.jpg');">
+        <h3>Dakar-Amsar Projesi, Senegal (2024)</h3>
+        <p>
+          Senegal-Dakar-Alma-Dies bölgesinde iki bina yaptık. Bir binada giydirme cephe sistemi, cepheye çekizdiği kapılar, çift açılır giriş kapıları, fotoselli kapılar, dış cephe menfezler ve dekoratif kutular uyguladık. 
+          Diğer binada full sürme kapılar ve 7 adet ışıklık yaptık. Proje aşamasında yoğun yer aldık, imalatı biz yaptık ve montajı oradaki ekiplerimiz süpervizörümüz aracılığıyla tamamladı. 
+          Bu proje bölgeye ilham verici bir iş oldu ve MZ Yapım Merkezi’nin uluslararası alandaki kapasitesini gösterdi.
+        </p>
+      </div>
+
+      <div class="project-item" style="background-image: url('projeler_genel.jpg');">
+        <h3>Diğer Konut, Villa ve Toplu Konut Projeleri (2018-2025)</h3>
+        <p>
+          6 yılı aşkın sürede, sayısız konut, villa ve toplu konut projesinde çeşitli alüminyum giydirme cephe sistemleri, skylight sistemleri, spider sistemler, kompozit paneller ve özel tasarım detaylar uyguladık. 
+          Her projede estetik, dayanıklılık ve işlevselliği öncelik olarak belirledik. 
+          Profesyonel ekiplerimizle saha ölçümlerini aldık, imalat projelerini hazırladık ve uygulamaları başarıyla gerçekleştirdik. 
+          Daha önce yapıp kaydettiğimiz birçok proje bu başlıca projelerimizin yanında, MZ Yapım Merkezi’nin sektör tecrübesini ve mühendislik yetkinliğini kanıtlamaktadır.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>

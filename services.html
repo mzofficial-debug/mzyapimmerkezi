@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MZ Yapım Merkezi - Hizmetler</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #333;
+      line-height: 1.6;
+      padding-top: 60px; /* nav için boşluk */
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #222;
+      z-index: 1000;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      padding: 15px 25px;
+      display: inline-block;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background: #ffd700;
+      color: #111;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    header h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 20px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    section {
+      padding: 80px 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 50px;
+      font-weight: bold;
+    }
+
+    .service-item {
+      margin-bottom: 80px;
+      padding: 100px 20px;
+      color: white;
+      position: relative;
+      text-align: center;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .service-item h3 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #ffd700;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+      position: relative;
+      z-index: 2;
+    }
+
+    .service-item p {
+      font-size: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+      position: relative;
+      z-index: 2;
+    }
+
+    .service-item::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background-color: rgba(0,0,0,0.5);
+      z-index: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Anasayfa</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="services.html">Hizmetler</a>
+    <a href="projects.html">Projeler</a>
+    <a href="contact.html">İletişim</a>
+  </nav>
+
+  <header>
+    <h1>MZ Yapım Merkezi</h1>
+    <p>Alüminyum Giydirme Cephe Sistemleri | Kompozit Panel | Spider Sistemler | Skylight & Doğrama Sistemleri</p>
+  </header>
+
+  <section id="services">
+    <div class="service-content">
+      <h2 class="section-title">Hizmet Alanlarımız</h2>
+
+      <!-- Alüminyum Giydirme Cephe Sistemleri -->
+      <div class="service-item" style="background-image: url('hizmetler_aluminyum.jpg'); background-size: cover; background-position: center;">
+        <h3>Alüminyum Giydirme Cephe Sistemleri</h3>
+        <p>Modern mimarinin estetik ve fonksiyonellik taleplerine yanıt veren alüminyum giydirme cephe sistemlerimiz, dayanıklılık, enerji verimliliği ve uzun ömürlü kullanım açısından öne çıkıyor. Yüksek kaliteli alüminyum profiller kullanarak, cephelerin hem görsel olarak etkileyici hem de teknik olarak sağlam olmasını sağlıyoruz. Tasarım ve planlamadan üretim ve montaja kadar her aşamada profesyonel çözümler sunuyoruz.</p>
+      </div>
+
+      <!-- Kompozit Panel Kaplama Çözümleri -->
+      <div class="service-item" style="background-image: url('hizmetler_kompozit.jpg'); background-size: cover; background-position: center;">
+        <h3>Kompozit Panel Kaplama Çözümleri</h3>
+        <p>Farklı renk, desen ve yüzey seçenekleriyle binalara modern ve şık bir görünüm kazandırıyoruz. Hafif ve dayanıklı yapısı ile bakım ihtiyacını minimuma indiriyoruz. Kompozit paneller, güvenilir üretim tesislerinden temin edilerek, projeye özel kesim ve montaj ile uygulanır. Asimetrik cepheler, özel geometrik tasarımlar ve 3D modellemelerle projelendirme yapılır.</p>
+      </div>
+
+      <!-- Spider Cephe Sistemleri -->
+      <div class="service-item" style="background-image: url('hizmetler_spider.jpg'); background-size: cover; background-position: center;">
+        <h3>Spider Cephe Sistemleri</h3>
+        <p>Minimal metal bağlantı ile cam cephelerde şeffaflık ve modern bir görünüm sağlar. Açık görüş hatları ve ışık geçirgenliği ile estetik çözümler sunar. Tasarım mühendislik hesaplarıyla belirlenir, paslanmaz çelik spider elemanları hassas işçilikle üretilir ve montajlanır.</p>
+      </div>
+
+      <!-- Stick Cephe Sistemleri -->
+      <div class="service-item" style="background-image: url('hizmetler_stick.jpg'); background-size: cover; background-position: center;">
+        <h3>Stick Cephe Sistemleri</h3>
+        <p>Stick sistemler, modüler yapısıyla büyük cam cephelerde esneklik ve hızlı uygulama sağlar. Modüler ve standart profillerle cephe sistemleri tasarlanır ve profesyonel ekipler tarafından sahada birleştirilip monte edilir.</p>
+      </div>
+
+      <!-- Skylight / Işıklık Sistemleri -->
+      <div class="service-item" style="background-image: url('hizmetler_skylight.jpg'); background-size: cover; background-position: center;">
+        <h3>Skylight / Işıklık Sistemleri</h3>
+        <p>Doğal ışığın maksimum verimle kullanılmasını sağlayan skylight ve ışıklık sistemleri ile enerji tasarrufu sağlanır ve iç mekanlarda ferah bir atmosfer yaratılır. Cephe ve çatıya özel açılımlarda tasarlanır ve dayanıklı alüminyum-cam kombinasyonlarıyla üretilir.</p>
+      </div>
+
+      <!-- Doğrama Sistemleri -->
+      <div class="service-item" style="background-image: url('hizmetler_dograma.jpg'); background-size: cover; background-position: center;">
+        <h3>Doğrama Sistemleri (Pencere, Kapı, Sürme Sistemler)</h3>
+        <p>Dayanıklı malzemelerle, estetik ve fonksiyonelliği bir araya getiren pencere, kapı ve sürme sistemleri sunuyoruz. Çift kanatlı, katlanır, sürme ve panar kapı sistemleriyle projelere özel çözümler sağlanır. İmalat ve montaj süreçlerinde kalite ve güvenlik önceliğimizdir.</p>
+      </div>
+
+      <!-- Paslanmaz Çelik ve Özel Tasarım Detay Çözümleri -->
+      <div class="service-item" style="background-image: url('hizmetler_ozel.jpg'); background-size: cover; background-position: center;">
+        <h3>Paslanmaz Çelik Korkuluk ve Özel Tasarım Detay Çözümleri</h3>
+        <p>Binalara prestij ve güvenlik kazandıran özel tasarım paslanmaz çelik korkuluklar, merdiven ve balkon detayları sunar. Mimari çizime uygun özel üretim ve modern montaj teknikleri ile tamamlanır.</p>
+      </div>
+
+      <!-- Cephe Mühendisliği ve Danışmanlık -->
+      <div class="service-item" style="background-image: url('hizmetler_danismanlik.jpg'); background-size: cover; background-position: center;">
+        <h3>Cephe Mühendisliği ve Danışmanlık</h3>
+        <p>Profesyonel ekibimiz, cephe projeleriniz için mühendislik desteği, tasarım danışmanlığı ve uygulama çözümleri sunar. Proje yönetimi ve danışmanlık ile her aşamada güvenli ve kaliteli çözümler sağlanır.</p>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
